@@ -9,6 +9,8 @@ export interface ExperienceEntry {
   summary: string;
   /** Detail shown on the CV. */
   highlights: string[];
+  /** Highlights split by area, shown instead of `highlights` when set. */
+  highlightGroups?: { title: string; items: string[] }[];
   stack?: string[];
 }
 
@@ -31,29 +33,46 @@ export interface CvProject {
 }
 
 export const cvSummary
-  = 'Software engineer with over a decade of experience across web, Android and infrastructure, '
-    + 'focused on open-source, privacy-preserving software. I lead the frontend of rotki, a local-first '
-    + 'portfolio tracking and accounting application, maintain its design system and shared tooling, '
-    + 'and run the infrastructure behind its hosted services.';
+  = 'Senior software engineer with over a decade of experience across web, desktop, Android and '
+    + 'infrastructure. My focus is frontend (TypeScript, Vue) and infrastructure, with long-running Android experience (Kotlin) and working knowledge of Python and Django. '
+    + 'Since 2018 I have worked on rotki, an open-source, local-first portfolio tracking and accounting '
+    + 'application, from its interface and design system to its release pipeline and hosted services.';
 
 export const experience: ExperienceEntry[] = [
   {
     company: 'Rotki Solutions GmbH',
-    highlights: [
-      'Lead frontend development of rotki, an open-source, local-first portfolio tracker and accounting app (Electron, Vue 3, TypeScript, Python backend): architecture, code review and features across balances, history, accounting and settings.',
-      'Drove the incremental migration from Vue 2, Vuex, Vuetify and webpack to Vue 3, Composition API, Pinia, Vite and Vitest while feature work continued.',
-      'Created and maintain @rotki/ui-library, an open-source Vue component library and design system on Tailwind CSS, published on npm with Storybook docs, and moved the app off Vuetify onto it.',
-      'Designed core parts of the app experience: the background task center, notifications and actions center, history event and data-issue workflows, advanced filtering and the settings pages.',
-      'Own the frontend testing strategy: Vitest unit and component tests and Playwright end-to-end suites that run against the packaged app, sharded in CI.',
-      'Maintain the CI and release pipeline on GitHub Actions for Linux, macOS and Windows desktop builds, including code signing, notarization, auto-updates and build provenance attestations.',
-      'Build and maintain rotki.com (Nuxt): product, integration and SEO landing pages, the account area, sign-up and the subscription checkout and payment flows.',
-      'Develop the premium feature UI, such as portfolio graphs and staking dashboards.',
-      'Operate the infrastructure for rotki\'s hosted services with Ansible and Docker Swarm: deployments, backups and Grafana monitoring.',
-      'Maintain shared open-source tooling (@rotki/eslint-config, @rotki/eslint-plugin, reusable GitHub Actions) and contribute to the user documentation.',
+    highlightGroups: [
+      {
+        items: [
+          'Lead the frontend of rotki, an open-source desktop and web app for portfolio tracking and accounting, as one of its main contributors.',
+          'Drove a gradual migration to a modern Vue 3 and TypeScript stack while feature work continued.',
+          'Created and maintain the open-source component library and design system used across the products.',
+          'Own the frontend testing strategy and made the test suites about twice as fast.',
+          'Improved performance for users with large amounts of data, removing most of the visible lag in long lists.',
+        ],
+        title: 'Frontend',
+      },
+      {
+        items: [
+          'Main operator of the production and staging platform since 2021. Moved it to rolling deploys with automatic rollback, so routine releases cause no downtime.',
+          'Improved security, monitoring, alerting and backups, including tested restores.',
+          'Maintain the CI and release pipeline for Linux, macOS, Windows and Docker, including code signing and auto-updates.',
+          'Documented the platform so that others can take it over.',
+        ],
+        title: 'Infrastructure and releases',
+      },
+      {
+        items: [
+          'Build and maintain the company website: accounts, sign-up, subscriptions and checkout.',
+          'Contribute to its Django backend, mainly API endpoints, authentication, payment reliability and performance.',
+        ],
+        title: 'Web platform',
+      },
     ],
+    highlights: [],
     period: '2021 - Now',
     role: 'Frontend Lead / Infrastructure',
-    stack: ['Vue 3', 'TypeScript', 'Nuxt', 'Pinia', 'Electron', 'Tailwind CSS', 'Vitest', 'Playwright', 'Storybook', 'GitHub Actions', 'Python', 'Ansible', 'Docker Swarm', 'Grafana'],
+    stack: ['Vue 3', 'TypeScript', 'Nuxt', 'Pinia', 'Electron', 'Tailwind CSS', 'Vitest', 'Playwright', 'Storybook', 'GitHub Actions', 'Python', 'Django', 'PostgreSQL', 'Redis', 'Ansible', 'Docker Swarm', 'Traefik', 'Prometheus', 'Grafana'],
     summary: 'Working with Vue.js/TypeScript, Ansible & Docker Swarm.',
   },
   {
@@ -93,19 +112,11 @@ export const experience: ExperienceEntry[] = [
   {
     company: 'arx.net S.A.',
     highlights: [
-      'Built the frontend of a custom content management system for a credit information provider, as a single-page application with Foundation, Handlebars and Sammy.js over a Perl (Apache::ASP) backend.',
+      'Started as an intern on the frontend and Redis/Perl backend of a dashboard that became part of the Minimob mobile advertising platform.',
+      'Built the single-page frontend of a custom content management system for a credit information provider.',
     ],
-    period: '2013 - 2014',
+    period: '2012 - 2014',
     role: 'Frontend Developer',
-    summary: 'Web development with Apache::ASP, Perl, and JQuery.',
-  },
-  {
-    company: 'arx.net S.A.',
-    highlights: [
-      'Worked on the frontend and parts of the Redis/Perl backend of a dashboard that became part of the Minimob mobile advertising platform.',
-    ],
-    period: '2012 - 2013',
-    role: 'Intern',
     summary: 'Web development with Apache::ASP, Perl, and JQuery.',
   },
   {
@@ -123,34 +134,35 @@ export const education: EducationEntry[] = [
   {
     degree: 'Bachelor\'s Degree',
     institution: 'IT department, ATEI Thessalonikis',
-    period: '2004 - 2014',
+    period: '2014',
   },
 ];
 
 export const languages: string[] = [
   'Greek (native)',
-  'English (Certificate of Proficiency, University of Michigan)',
+  'English (fluent, Certificate of Proficiency, University of Michigan)',
+  'German (basic, currently learning)',
 ];
 
 export const cvProjects: CvProject[] = [
   {
-    description: 'Open-source (GPLv3) Android app and C# MusicBee plugin for controlling the MusicBee player remotely, available on Google Play.',
+    description: 'Open-source Android app for controlling the MusicBee player over the local network, available on Google Play, with a companion Windows plugin. Creator and main developer of both. Modular Kotlin app with Jetpack Compose, home screen widgets, media controls and automated tests. The plugin\'s recent rewrite from C# to a Rust core was done with AI assistance (Claude Code).',
     period: '2011 - Now',
     title: 'MusicBee Remote',
     url: 'https://mbrc.kelsos.net',
   },
   {
-    description: 'Android app for a proof-of-location platform that lets users interact with Ethereum smart contracts based on their location.',
-    period: '2017',
-    title: 'Sikorka',
-    url: 'https://github.com/Sikorkaio/android-app',
+    description: 'Open-source (MIT) local-first writing studio for novels and picture books that runs on the user\'s own AI models, as a desktop app or a self-hosted server. Vue and TypeScript interface, Rust backend, Playwright tests. Built with AI assistance (Claude Code).',
+    period: '2026 - Now',
+    title: 'Sagaloom',
+    url: 'https://github.com/kelsos/sagaloom',
   },
 ];
 
 export const skillCategories: SkillCategory[] = [
   {
     name: 'Languages',
-    skills: ['TypeScript', 'Python', 'Kotlin', 'Go', 'C#', 'JavaScript', 'Lua', 'Rust'],
+    skills: ['TypeScript', 'JavaScript', 'Python', 'Kotlin', 'C#', 'Lua', 'Rust (hobby)', 'Go (hobby)'],
   },
   {
     name: 'Frontend',
@@ -158,18 +170,18 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     name: 'Backend/Systems',
-    skills: ['Python CLI', 'Go CLI', '.NET Framework', 'REST APIs'],
+    skills: ['Django (working knowledge)', 'REST APIs', 'PostgreSQL', 'Redis', 'Huey', 'Braintree', 'Python CLI', '.NET Framework'],
   },
   {
     name: 'Mobile',
-    skills: ['Android', 'Kotlin', 'Architecture Components', 'Koin DI', 'Material Design'],
+    skills: ['Android', 'Kotlin', 'Jetpack Compose', 'Coroutines', 'Room', 'Paging', 'Media3', 'Koin', 'Material Design'],
   },
   {
     name: 'Tools & DevOps',
-    skills: ['Docker', 'Ansible', 'Git', 'pytest', 'Vitest', 'Robolectric', 'MockK', 'npm', 'pnpm', 'uv', 'Gradle', 'ESLint'],
+    skills: ['Docker', 'Docker Swarm', 'Ansible', 'Traefik', 'Prometheus', 'Grafana', 'Loki', 'GitHub Actions', 'Git', 'Playwright', 'pytest', 'Robolectric', 'MockK', 'npm', 'pnpm', 'uv', 'Gradle', 'ESLint'],
   },
   {
-    name: 'Specialized',
-    skills: ['CLI Development', 'Cross-platform Apps', 'Open Source', 'UI/UX Design Systems', 'Privacy-focused Apps', 'Developer Tooling'],
+    name: 'AI tooling',
+    skills: ['Claude Code', 'AI-assisted development, review and testing'],
   },
 ];

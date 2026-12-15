@@ -5,7 +5,7 @@ definePageMeta({ layout: 'cv' });
 
 useSeoMeta({
   title: 'CV - Konstantinos Paparas',
-  description: 'Curriculum vitae of Konstantinos Paparas, software engineer and Frontend Lead at Rotki.',
+  description: 'Curriculum vitae of Konstantinos Paparas, senior software engineer in Berlin.',
 });
 
 const {
@@ -53,7 +53,7 @@ const contacts = [
           Konstantinos Paparas
         </h1>
         <p class="mt-1 text-[15px] font-medium text-[#b45309]">
-          Software Engineer · Frontend Lead
+          Senior Software Engineer · Frontend and Infrastructure
         </p>
         <ul class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[12.5px] text-[#78716c]">
           <li>Berlin, Germany</li>
@@ -90,14 +90,28 @@ const contacts = [
             </h3>
             <span class="text-[12px] tabular-nums text-[#78716c]">{{ entry.period }}</span>
           </div>
-          <ul class="mt-1.5 list-disc space-y-0.5 pl-4 text-[12.5px] leading-snug marker:text-[#b45309]">
-            <li
-              v-for="(item, i) in entry.highlights"
-              :key="i"
+          <template
+            v-for="group in entry.highlightGroups ?? [{ title: '', items: entry.highlights }]"
+            :key="group.title"
+          >
+            <h4
+              v-if="group.title"
+              class="mt-2 text-[12.5px] font-semibold text-[#1c1917]"
             >
-              {{ item }}
-            </li>
-          </ul>
+              {{ group.title }}
+            </h4>
+            <ul
+              class="list-disc space-y-0.5 pl-4 text-[12.5px] leading-snug marker:text-[#b45309]"
+              :class="group.title ? 'mt-0.5' : 'mt-1.5'"
+            >
+              <li
+                v-for="(item, i) in group.items"
+                :key="i"
+              >
+                {{ item }}
+              </li>
+            </ul>
+          </template>
           <p
             v-if="entry.stack"
             class="mt-1 text-[11.5px] text-[#78716c]"
@@ -188,7 +202,7 @@ const contacts = [
 .cv-heading {
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   color: #1c1917;
   border-bottom: 1px solid #e7e2da;
