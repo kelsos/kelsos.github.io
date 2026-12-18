@@ -10,25 +10,25 @@ const {
 } = useRuntimeConfig();
 
 useSeoMeta({
-  title: 'Konstantinos Paparas (Kelsos) - Privacy-First Open Source Software Engineer',
-  description: 'Software engineer specializing in open-source development with focus on privacy-preserving applications. Frontend Lead at Rotki building tools for financial privacy.',
+  title: 'Konstantinos Paparas (Kelsos) - Senior Software Engineer · Frontend & Infrastructure',
+  description: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
   keywords: 'konstantinos paparas, kelsos, portfolio, software engineer, vue.js, typescript, kotlin, android, rotki, privacy, open source, berlin',
   author: 'Konstantinos Paparas',
-  ogTitle: 'Konstantinos Paparas (Kelsos) - Privacy-First Open Source Software Engineer',
-  ogDescription: 'Software engineer specializing in open-source development with focus on privacy-preserving applications. Frontend Lead at Rotki building tools for financial privacy.',
+  ogTitle: 'Konstantinos Paparas (Kelsos) - Senior Software Engineer · Frontend & Infrastructure',
+  ogDescription: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
   ogType: 'website',
   ogUrl: 'https://kelsos.net',
   ogSiteName: 'Konstantinos Paparas Portfolio',
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Konstantinos Paparas (Kelsos) - Privacy-First Open Source Software Engineer',
-  twitterDescription: 'Software engineer specializing in open-source development with focus on privacy-preserving applications. Frontend Lead at Rotki.',
+  twitterTitle: 'Konstantinos Paparas (Kelsos) - Senior Software Engineer · Frontend & Infrastructure',
+  twitterDescription: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
 });
 
 // Site-wide default OG image, rendered at build by the Satori template
 // (app/components/OgImage/Site.satori.vue). Pages can override per-route.
 defineOgImage('Site', {
-  title: 'Privacy-First Open Source Software Engineer',
-  description: 'Frontend Lead at Rotki building tools for financial privacy. Vue.js, TypeScript, Kotlin.',
+  title: 'Senior Software Engineer · Frontend & Infrastructure',
+  description: 'Vue.js, TypeScript and Kotlin. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
 });
 
 useHead({

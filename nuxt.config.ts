@@ -153,7 +153,7 @@ export default defineNuxtConfig({
 
   schemaOrg: {
     identity: {
-      description: 'Software engineer specializing in open-source development with focus on privacy-preserving applications. Frontend Lead at Rotki.',
+      description: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
       image: '/img/author.jpg',
       jobTitle: 'Software Engineer',
       name: 'Konstantinos Paparas',
@@ -174,7 +174,7 @@ export default defineNuxtConfig({
 
   site: {
     defaultLocale: 'en',
-    description: 'Software engineer specializing in open-source development with focus on privacy-preserving applications. Frontend Lead at Rotki.',
+    description: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
     name: 'Konstantinos Paparas Portfolio',
     url: 'https://kelsos.net',
   },

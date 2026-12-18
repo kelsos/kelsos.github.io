@@ -33,10 +33,9 @@ export interface CvProject {
 }
 
 export const cvSummary
-  = 'Senior software engineer with over a decade of experience across web, desktop, Android and '
-    + 'infrastructure. My focus is frontend (TypeScript, Vue) and infrastructure, with long-running Android experience (Kotlin) and working knowledge of Python and Django. '
-    + 'Since 2018 I have worked on rotki, an open-source, local-first portfolio tracking and accounting '
-    + 'application, from its interface and design system to its release pipeline and hosted services.';
+  = 'Senior software engineer with 15 years of experience across web, desktop and Android. '
+    + 'I specialize in Vue and TypeScript and take responsibility for the full release cycle, '
+    + 'from design systems and automated tests to deployment and production monitoring.';
 
 export const experience: ExperienceEntry[] = [
   {
@@ -45,16 +44,16 @@ export const experience: ExperienceEntry[] = [
       {
         items: [
           'Lead the frontend of rotki, an open-source desktop and web app for portfolio tracking and accounting, as one of its main contributors.',
+          'Cut frontend test runtime by roughly half while leading the testing strategy.',
           'Drove a gradual migration to a modern Vue 3 and TypeScript stack while feature work continued.',
           'Created and maintain the open-source component library and design system used across the products.',
-          'Own the frontend testing strategy and made the test suites about twice as fast.',
           'Improved performance for users with large amounts of data, removing most of the visible lag in long lists.',
         ],
         title: 'Frontend',
       },
       {
         items: [
-          'Main operator of the production and staging platform since 2021. Moved it to rolling deploys with automatic rollback, so routine releases cause no downtime.',
+          'Eliminated downtime during routine releases by introducing rolling deployments with automatic rollback. Manage production and staging infrastructure.',
           'Improved security, monitoring, alerting and backups, including tested restores.',
           'Maintain the CI and release pipeline for Linux, macOS, Windows and Docker, including code signing and auto-updates.',
           'Documented the platform so that others can take it over.',
@@ -70,10 +69,10 @@ export const experience: ExperienceEntry[] = [
       },
     ],
     highlights: [],
-    period: '2021 - Now',
+    period: '2021 – Jan 2027',
     role: 'Frontend Lead / Infrastructure',
     stack: ['Vue 3', 'TypeScript', 'Nuxt', 'Pinia', 'Electron', 'Tailwind CSS', 'Vitest', 'Playwright', 'Storybook', 'GitHub Actions', 'Python', 'Django', 'PostgreSQL', 'Redis', 'Ansible', 'Docker Swarm', 'Traefik', 'Prometheus', 'Grafana'],
-    summary: 'Working with Vue.js/TypeScript, Ansible & Docker Swarm.',
+    summary: 'Led frontend development, built the design system and introduced zero-downtime deployments.',
   },
   {
     company: 'rotki',
@@ -82,10 +81,10 @@ export const experience: ExperienceEntry[] = [
       'Introduced Cypress end-to-end tests to replace the Spectron suite.',
       'Set up macOS code signing and notarization for the Electron releases.',
     ],
-    period: '2018 - 2021',
+    period: '2018 – 2021',
     role: 'Open-source Contributor',
     stack: ['Vue.js', 'TypeScript', 'Vuex', 'Vuetify', 'Cypress', 'Electron'],
-    summary: 'Working with Vue.js/TypeScript on the frontend.',
+    summary: 'Rebuilt the frontend in Vue.js and introduced Cypress end-to-end tests.',
   },
   {
     company: 'brainbot technologies AG',
@@ -93,7 +92,7 @@ export const experience: ExperienceEntry[] = [
       'Developed the Raiden WebUI, the Angular frontend for the Python implementation of the Raiden Network.',
       'Part of the Raiden Light Client team, working on the TypeScript SDK, CLI and the Vue.js dApp for off-chain token transfers.',
     ],
-    period: '2018 - 2020',
+    period: '2018 – 2020',
     role: 'Software Engineer',
     stack: ['Angular', 'Vue.js', 'TypeScript', 'RxJS', 'Ethereum'],
     summary: 'Raiden Network WebUI and part of the Raiden Light Client/Dapp team.',
@@ -104,7 +103,7 @@ export const experience: ExperienceEntry[] = [
       'Core team member of White Mobile Cloud, a white-label cloud backup and restore platform, responsible for developing and maintaining its Android client.',
       'Maintained web-based content management systems and internal tools, and provided technical support for client services.',
     ],
-    period: '2015 - 2018',
+    period: '2015 – 2018',
     role: 'Senior Android Developer',
     stack: ['Android', 'Kotlin', 'Java', 'RxJava', 'Retrofit', 'Perl', 'JavaScript'],
     summary: 'Lead of the Android client of White Mobile Cloud.',
@@ -115,7 +114,7 @@ export const experience: ExperienceEntry[] = [
       'Started as an intern on the frontend and Redis/Perl backend of a dashboard that became part of the Minimob mobile advertising platform.',
       'Built the single-page frontend of a custom content management system for a credit information provider.',
     ],
-    period: '2012 - 2014',
+    period: '2012 – 2014',
     role: 'Frontend Developer',
     summary: 'Web development with Apache::ASP, Perl, and JQuery.',
   },
@@ -124,7 +123,7 @@ export const experience: ExperienceEntry[] = [
     highlights: [
       'Developed a multiplayer card game in ActionScript 3 and Apache Flex, worked on its PHP/MySQL backend and administered its Linux servers.',
     ],
-    period: '2011 - 2013',
+    period: '2011 – 2013',
     role: 'Software Developer / Infrastructure',
     summary: 'Part of a small team working with Adobe Flex/ActionScript 3/PHP/MySQL.',
   },
@@ -146,14 +145,14 @@ export const languages: string[] = [
 
 export const cvProjects: CvProject[] = [
   {
-    description: 'Open-source Android app for controlling the MusicBee player over the local network, available on Google Play, with a companion Windows plugin. Creator and main developer of both. Modular Kotlin app with Jetpack Compose, home screen widgets, media controls and automated tests. The plugin\'s recent rewrite from C# to a Rust core was done with AI assistance (Claude Code).',
-    period: '2011 - Now',
+    description: 'Created and maintain an Android app and Windows plugin for controlling MusicBee over a local network. Built the app with Kotlin and Jetpack Compose, including home screen widgets and media controls. Rewrote the plugin core from C# to Rust.',
+    period: '2011 – Present',
     title: 'MusicBee Remote',
     url: 'https://mbrc.kelsos.net',
   },
   {
-    description: 'Open-source (MIT) local-first writing studio for novels and picture books that runs on the user\'s own AI models, as a desktop app or a self-hosted server. Vue and TypeScript interface, Rust backend, Playwright tests. Built with AI assistance (Claude Code).',
-    period: '2026 - Now',
+    description: 'Open-source (MIT) local-first writing studio for novels and picture books that runs on the user\'s own AI models, as a desktop app or a self-hosted server. Vue and TypeScript interface, Rust backend, Playwright tests.',
+    period: '2026 – Present',
     title: 'Sagaloom',
     url: 'https://github.com/kelsos/sagaloom',
   },
@@ -162,23 +161,23 @@ export const cvProjects: CvProject[] = [
 export const skillCategories: SkillCategory[] = [
   {
     name: 'Languages',
-    skills: ['TypeScript', 'JavaScript', 'Python', 'Kotlin', 'C#', 'Lua', 'Rust (hobby)', 'Go (hobby)'],
+    skills: ['TypeScript', 'JavaScript', 'Python', 'Kotlin', 'C#', 'Rust (hobby)'],
   },
   {
     name: 'Frontend',
-    skills: ['Vue.js 3', 'Nuxt.js', 'Angular', 'Tailwind CSS', 'PostCSS', 'Storybook', 'Vue I18n', 'Vite', 'Vitest'],
+    skills: ['Vue.js 3', 'Nuxt.js', 'Angular', 'Tailwind CSS', 'Storybook', 'Vite', 'Vitest'],
   },
   {
     name: 'Backend/Systems',
-    skills: ['Django (working knowledge)', 'REST APIs', 'PostgreSQL', 'Redis', 'Huey', 'Braintree', 'Python CLI', '.NET Framework'],
+    skills: ['Django (working knowledge)', 'REST APIs', 'PostgreSQL', 'Redis', 'Huey', 'Braintree', '.NET Framework'],
   },
   {
     name: 'Mobile',
-    skills: ['Android', 'Kotlin', 'Jetpack Compose', 'Coroutines', 'Room', 'Paging', 'Media3', 'Koin', 'Material Design'],
+    skills: ['Android', 'Kotlin', 'Jetpack Compose', 'Coroutines', 'Room', 'Media3'],
   },
   {
     name: 'Tools & DevOps',
-    skills: ['Docker', 'Docker Swarm', 'Ansible', 'Traefik', 'Prometheus', 'Grafana', 'Loki', 'GitHub Actions', 'Git', 'Playwright', 'pytest', 'Robolectric', 'MockK', 'npm', 'pnpm', 'uv', 'Gradle', 'ESLint'],
+    skills: ['Docker', 'Docker Swarm', 'Ansible', 'Traefik', 'Prometheus', 'Grafana', 'Loki', 'GitHub Actions', 'Playwright', 'pytest'],
   },
   {
     name: 'AI tooling',
