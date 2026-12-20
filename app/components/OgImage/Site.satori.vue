@@ -33,7 +33,7 @@ const { title, description } = defineProps<{
         {{ title || 'Privacy-First Open Source Software Engineer' }}
       </h1>
       <p class="text-2xl text-neutral-400 max-w-4xl">
-        {{ description || 'Vue.js, TypeScript and Kotlin. Open to on-site or hybrid roles in Berlin and remote roles within Germany.' }}
+        {{ description || 'Vue.js, TypeScript and Kotlin. Open to on-site or hybrid roles in Berlin.' }}
       </p>
     </div>
 

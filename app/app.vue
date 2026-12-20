@@ -11,24 +11,24 @@ const {
 
 useSeoMeta({
   title: 'Konstantinos Paparas (Kelsos) - Senior Software Engineer · Frontend & Infrastructure',
-  description: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
+  description: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin.',
   keywords: 'konstantinos paparas, kelsos, portfolio, software engineer, vue.js, typescript, kotlin, android, rotki, privacy, open source, berlin',
   author: 'Konstantinos Paparas',
   ogTitle: 'Konstantinos Paparas (Kelsos) - Senior Software Engineer · Frontend & Infrastructure',
-  ogDescription: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
+  ogDescription: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin.',
   ogType: 'website',
   ogUrl: 'https://kelsos.net',
   ogSiteName: 'Konstantinos Paparas Portfolio',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Konstantinos Paparas (Kelsos) - Senior Software Engineer · Frontend & Infrastructure',
-  twitterDescription: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
+  twitterDescription: 'Software engineer specializing in privacy-focused open-source software. Open to on-site or hybrid roles in Berlin.',
 });
 
 // Site-wide default OG image, rendered at build by the Satori template
 // (app/components/OgImage/Site.satori.vue). Pages can override per-route.
 defineOgImage('Site', {
   title: 'Senior Software Engineer · Frontend & Infrastructure',
-  description: 'Vue.js, TypeScript and Kotlin. Open to on-site or hybrid roles in Berlin and remote roles within Germany.',
+  description: 'Vue.js, TypeScript and Kotlin. Open to on-site or hybrid roles in Berlin.',
 });
 
 useHead({

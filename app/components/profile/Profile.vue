@@ -33,7 +33,7 @@ const { public: { email } } = useRuntimeConfig();
 
           <p class="mt-6 border-l-2 border-accent pl-4 leading-relaxed text-body">
             <strong class="font-medium text-fg">Available from February 2027.</strong>
-            I’m looking for an on-site or hybrid role in Berlin or a remote role within Germany.
+            I’m looking for an on-site or hybrid role in Berlin.
             I prefer teams that work primarily in English.
           </p>
 
